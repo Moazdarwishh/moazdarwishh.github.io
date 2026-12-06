@@ -190,6 +190,21 @@ section { padding: 60px 0; border-top: 1px solid var(--border); }
   transition: background .2s ease, color .2s ease, border-color .2s ease;
 }
 .chip:hover { background: var(--accent-soft); color: var(--accent); border-color: #c9dccf; }
+
+/* Live projects: a dark card so finished work stands out from "coming soon".
+   Applies to any project whose status is "live" in script.js. */
+.project[data-status="live"] {
+  background: var(--text); border-color: var(--text); color: #fff;
+}
+.project[data-status="live"]:hover { border-color: var(--accent); }
+.project[data-status="live"] p { color: #b9c4bd; }
+.project[data-status="live"] .status.live { background: rgba(127, 209, 161, .16); color: #7fd1a1; }
+.project[data-status="live"] .chip {
+  background: rgba(255, 255, 255, .06); border-color: rgba(255, 255, 255, .14); color: #cfe0d5;
+}
+.project[data-status="live"] .chip:hover { background: rgba(127, 209, 161, .16); border-color: #7fd1a1; color: #7fd1a1; }
+.project[data-status="live"] .btn-ghost { background: transparent; border-color: rgba(255, 255, 255, .25); color: #fff; }
+.project[data-status="live"] .btn-ghost:hover { border-color: #7fd1a1; color: #7fd1a1; }
 .links { margin-top: auto; display: flex; gap: 8px; flex-wrap: wrap; }
 .links .btn { font-size: 0.82rem; padding: 7px 13px; }
 .demo-frame {
