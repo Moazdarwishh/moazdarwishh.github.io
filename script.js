@@ -1,11 +1,11 @@
 const PROJECTS = [
   {
-    title: "Multi-Agent System",
-    status: "progress",
-    description: "A team of AI agents built with LangGraph that collaborate, use tools and split complex tasks between specialized agents.",
-    stack: ["LangGraph", "LangChain", "Python"],
-    github: "",
-    demo: "",
+    title: "Music Store Support Assistant",
+    status: "live",
+    description: "A multi-agent customer support assistant built with LangGraph. A supervisor routes each question to a music catalog or billing agent, customers verify their identity before seeing their own purchases, and each step streams live into a Next.js chat. The demo runs on a free server, so the first load may take up to a minute.",
+    stack: ["LangGraph", "Multi-Agent", "FastAPI", "Next.js", "Docker"],
+    github: "https://github.com/Moazdarwishh/MultiAgent_MusicStore_App",
+    demo: "https://multi-agent-music-store-app.vercel.app",
     embed: ""
   },
   {
